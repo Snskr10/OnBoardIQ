@@ -1,0 +1,20 @@
+{
+  "customers": [
+    {
+      "customer_id": "CUST9001",
+      "customer_name": "Sample User One",
+      "product_type": "savings_account",
+      "onboarding_stage": "document_upload",
+      "missing_documents": ["id_proof"],
+      "risk_level": "low"
+    },
+    {
+      "customer_id": "CUST9002",
+      "customer_name": "Sample User Two",
+      "product_type": "personal_loan",
+      "onboarding_stage": "kyc_verification",
+      "missing_documents": [],
+      "risk_level": "high"
+    }
+  ]
+}

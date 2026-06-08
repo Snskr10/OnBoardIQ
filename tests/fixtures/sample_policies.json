@@ -1,0 +1,14 @@
+{
+  "policies": [
+    {
+      "policy_id": "POL-001",
+      "title": "Document Reminder Policy",
+      "summary": "Customers with missing documents should receive a checklist and upload guidance."
+    },
+    {
+      "policy_id": "POL-002",
+      "title": "High Risk Escalation Policy",
+      "summary": "High-risk onboarding cases must be routed for assisted review."
+    }
+  ]
+}

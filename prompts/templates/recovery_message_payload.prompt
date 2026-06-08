@@ -1,0 +1,12 @@
+Create one customer recovery response using the context below.
+Return JSON only.
+
+Customer name: {customer_name}
+Product type: {product_type}
+Drop reason: {drop_reason}
+Recovery type: {recovery_type}
+Next action: {next_action}
+Missing documents: {missing_documents}
+Risk level: {risk_level}
+Retrieved policy IDs: {policy_ids}
+Retrieved policy context: {policy_context}

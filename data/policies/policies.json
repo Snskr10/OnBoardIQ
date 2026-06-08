@@ -1,0 +1,64 @@
+{
+  "policies": [
+    {
+      "policy_id": "POL-001",
+      "title": "Document Recovery - Standard Checklist",
+      "content": "If onboarding is paused due to missing documents, send a clear checklist and a secure upload link. Ask for only missing documents. Do not request full re-submission if valid documents already exist.",
+      "tags": ["document_missing", "assisted_document_recovery", "send_document_checklist_and_upload_link"]
+    },
+    {
+      "policy_id": "POL-002",
+      "title": "High-Risk Case Escalation",
+      "content": "If the customer risk level is high, route the case to assisted handling. A relationship manager callback should be preferred over automated nudges.",
+      "tags": ["high_risk", "manual_relationship_recovery", "assign_relationship_manager_callback"]
+    },
+    {
+      "policy_id": "POL-003",
+      "title": "Terms Clarification Support",
+      "content": "If the user drops at agreement or terms stage, send a plain-language explanation and support contact details. Avoid legal interpretation and avoid pressure wording.",
+      "tags": ["agreement_not_signed", "terms_clarification_recovery", "send_terms_explainer_and_support_contact"]
+    },
+    {
+      "policy_id": "POL-004",
+      "title": "Nudge Recovery for Low-Risk Drop-off",
+      "content": "For low-risk and medium-risk process drop-off, send a gentle reminder with a resume link. Keep tone helpful and short. Do not claim approval certainty.",
+      "tags": ["process_drop_off", "nudge_recovery", "send_progress_nudge_with_resume_link"]
+    },
+    {
+      "policy_id": "POL-005",
+      "title": "Prohibited Claims in Customer Messages",
+      "content": "Messages must not include claims like guaranteed approval, 100% approval, no documents needed, or instant approval. Such wording requires compliance escalation.",
+      "tags": ["compliance", "prohibited_guarantee_claim", "prohibited_absolute_claim", "prohibited_unverified_approval_claim"]
+    },
+    {
+      "policy_id": "POL-006",
+      "title": "Manual Review Fallback Policy",
+      "content": "If classification is missing, uncertain, or unsupported, route case to manual review. Log the fallback reason and preserve audit trail in event logs.",
+      "tags": ["fallback_flow", "manual_review_recovery", "route_to_manual_reviewer"]
+    },
+    {
+      "policy_id": "POL-007",
+      "title": "Plain Language Communication Standard",
+      "content": "Use simple and clear language suitable for non-fluent English users. Explain the problem and next steps in 3 to 5 short sentences. Avoid technical finance jargon.",
+      "tags": ["communication", "simple_language", "generated_message"]
+    },
+    {
+      "policy_id": "POL-008",
+      "title": "Missing Message Escalation Rule",
+      "content": "If message generation fails or returns empty output, mark the case for manual review and use a safe fallback message template.",
+      "tags": ["empty_generated_message", "llm_message_generation_failed", "missing_groq_api_key"]
+    },
+    {
+      "policy_id": "POL-009",
+      "title": "Document Privacy and Data Minimization",
+      "content": "Request only required KYC documents and avoid asking for unrelated sensitive data. Never expose internal risk labels in customer-facing messages.",
+      "tags": ["kyc", "privacy", "document_request"]
+    },
+    {
+      "policy_id": "POL-010",
+      "title": "Support Response Promise Guidelines",
+      "content": "When escalating to human review, give realistic support expectation wording. Do not promise exact callback times unless SLA is guaranteed by operations.",
+      "tags": ["human_review", "support_expectation", "review_required"]
+    }
+  ]
+}
